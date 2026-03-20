@@ -26,6 +26,8 @@ import os
 import time
 from collections import Counter
 
+import utils.transport
+import utils.session
 # ─── Constants ────────────────────────────────────────────────────────────────
 
 MIN_AREA       = 600
