@@ -17,6 +17,7 @@ Run: python src/main.py
 Press q to quit.
 """
 
+import utils.session
 import cv2
 import numpy as np
 import pytesseract
