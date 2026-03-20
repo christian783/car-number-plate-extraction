@@ -50,11 +50,6 @@ anpr-project/
 │
 ├── data/
 │   └── plates.csv     # Output log (created automatically)
-│
-└── screenshots/
-    ├── detection.png
-    ├── alignment.png
-    └── ocr.png
 ```
 
 Each `src/` file is a self-contained, independently runnable stage — allowing you to test and understand each step before running the full pipeline.
@@ -157,16 +152,6 @@ Plate Number,Timestamp
 RAH972U,2026-03-12 14:05:23
 RAB451K,2026-03-12 14:07:11
 ```
-
----
-
-## Screenshots
-
-| Stage | Preview |
-|-------|---------|
-| Detection | ![detection](screenshots/detection.png) |
-| Alignment | ![alignment](screenshots/alignment.png) |
-| OCR Result | ![ocr](screenshots/ocr.png) |
 
 ---
 
